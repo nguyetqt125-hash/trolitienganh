@@ -1,0 +1,6 @@
+{
+  "name": "Language Learning Chatbot",
+  "description": "Ứng dụng chatbot hỗ trợ học ngoại ngữ, nhận diện chữ (OCR) từ hình ảnh, dịch nghĩa và phân tích ngữ pháp bằng Gemini API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
